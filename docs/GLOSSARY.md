@@ -1,0 +1,24 @@
+# Glossary
+
+- **LLM:** Large Language Model; predicts text (GPT, Claude, Gemini).
+- **RAG:** Retrieval-Augmented Generation; give the LLM relevant documents at question time.
+- **Embedding:** a list of numbers representing the meaning of text.
+- **Vector database:** stores embeddings, finds nearest ones fast (Chroma, FAISS, Pinecone).
+- **Chunk:** a small piece of a document.
+- **Chunk overlap:** shared text between neighboring chunks.
+- **Retriever:** component that fetches relevant chunks.
+- **top-k:** how many chunks to retrieve.
+- **Similarity search:** find vectors closest to the query vector.
+- **Cosine similarity:** a measure of how aligned two vectors are.
+- **Prompt:** text instructions sent to the LLM.
+- **Context window:** maximum text the LLM can read at once.
+- **Token:** a word piece; the unit of LLM input/output and billing.
+- **Temperature:** randomness of output (0 = consistent).
+- **Hallucination:** confident but false output.
+- **Grounding:** tying answers to supplied sources.
+- **Metadata:** extra info on a chunk (file, page).
+- **MMR:** Maximal Marginal Relevance; retrieval that balances relevance and variety.
+- **Reranker:** a second model that re-sorts retrieved chunks by relevance.
+- **Hybrid search:** keyword search combined with vector search.
+- **Session state:** Streamlit's memory between reruns.
+- **Persist:** save data to disk so it survives restarts.
