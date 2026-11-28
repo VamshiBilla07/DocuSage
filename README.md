@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DocuSage
 
 A RAG (Retrieval-Augmented Generation) app that answers questions about PDFs and cites the page numbers.
@@ -195,3 +196,6 @@ This project is built in phases (see `PHASES.md`):
 ## License
 
 MIT
+=======
+# DocuSage
+>>>>>>> 0ee51b783eef2b74018cb2c8906f95dd4b9657a3
